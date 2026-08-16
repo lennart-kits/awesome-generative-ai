@@ -337,6 +337,7 @@ Generative Artificial Intelligence is a technology that creates original content
 - [OpenCreator](https://opencreator.io) - All-in-one AI workspace for video creation with text-to-video, image-to-video conversion, multi-language support, collaborative editing, and direct publishing to major platforms.
 - [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) - An image-to-video and text-to-video model developed by Niobotics ByteDance.
 
+- [videos.social](https://videos.social/?utm_source=lennart-kits-awesome-generative-ai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blog posts, PDFs, and prompts into editable faceless videos.
 ### Avatars
 
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
